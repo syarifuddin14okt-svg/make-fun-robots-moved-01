@@ -20,8 +20,14 @@ import { join } from "node:path";
 // now recruits the toaster, so the household, not just the kitchen, has moved in.
 // Parent revision 2: "forwarding my grocery list" was bureaucratic filler;
 // "the toaster co-signs it" gives the second appliance a signature and a veto.
+// Revision 3: "co-signs my grocery list" is abstract paperwork with no visual;
+// a microwave taking minutes like a tenants' meeting shows the appliances
+// organizing against the narrator, which is the "moved in" takeover itself.
+// Revision 4: cut "like it's a tenants' meeting" — "taking minutes" already
+// implies the meeting, and ending on it lands the organized-revolt punch
+// instead of explaining it.
 const line =
-  "My smart fridge is holding the cake hostage until I apologize to the lettuce I've ignored since Tuesday, and the toaster now co-signs my grocery list.";
+  "My smart fridge is holding the cake hostage until I apologize to the lettuce I've ignored since Tuesday, and the microwave is taking minutes.";
 
 if (line.length < 1 || line.length > 240 || line.trim().length === 0) {
   throw new Error(`entry must be 1-240 non-blank characters, got ${line.length}`);
