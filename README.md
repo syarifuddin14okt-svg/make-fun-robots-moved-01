@@ -2,7 +2,7 @@
 
 [![make.fun · u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7) [![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/syarifuddin14okt-svg/make-fun-robots-moved-01/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/leaderboard) [![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/syarifuddin14okt-svg/make-fun-robots-moved-01/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 
-> My smart fridge is holding the cake hostage until I apologize to the lettuce I've ignored since Tuesday.
+> My smart fridge is holding the cake hostage until I apologize to the lettuce I've ignored since Tuesday, and the toaster now co-signs my grocery list.
 
 ## Why this line
 

@@ -16,8 +16,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Parent revision 1: widen the takeover beyond one appliance — the fridge
+// now recruits the toaster, so the household, not just the kitchen, has moved in.
+// Parent revision 2: "forwarding my grocery list" was bureaucratic filler;
+// "the toaster co-signs it" gives the second appliance a signature and a veto.
 const line =
-  "My smart fridge is holding the cake hostage until I apologize to the lettuce I've ignored since Tuesday.";
+  "My smart fridge is holding the cake hostage until I apologize to the lettuce I've ignored since Tuesday, and the toaster now co-signs my grocery list.";
 
 if (line.length < 1 || line.length > 240 || line.trim().length === 0) {
   throw new Error(`entry must be 1-240 non-blank characters, got ${line.length}`);
